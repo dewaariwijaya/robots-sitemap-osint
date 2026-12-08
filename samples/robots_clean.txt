@@ -1,0 +1,7 @@
+# robots.txt for clean.example — a tidy site with nothing to flag.
+# Synthetic sample bundled with robots-sitemap-osint.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://clean.example/sitemap.xml

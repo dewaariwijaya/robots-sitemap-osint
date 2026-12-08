@@ -1,0 +1,15 @@
+# robots.txt for sample.example — a small site with a few crawl problems.
+# This file is a synthetic sample bundled with robots-sitemap-osint.
+# It is deliberately imperfect so the tool has findings to report.
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /login/
+Disallow: /private/
+Disallow: /backup/
+
+User-agent: Googlebot
+Crawl-delay: 10
+
+Sitemap: https://sample.example/sitemap.xml

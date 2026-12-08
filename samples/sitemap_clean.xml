@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- sitemap.xml for clean.example — a synthetic sample bundled with
+     robots-sitemap-osint. Every URL is allowed, fresh, and dated. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://clean.example/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://clean.example/about</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://clean.example/blog/welcome</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+</urlset>

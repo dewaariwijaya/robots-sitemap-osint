@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- sitemap.xml for sample.example — a synthetic sample bundled with
+     robots-sitemap-osint. Deliberately imperfect: one URL is blocked by
+     robots.txt, one is stale, and one has no lastmod date. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://sample.example/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://sample.example/about</loc>
+    <lastmod>2026-11-20</lastmod>
+  </url>
+  <url>
+    <loc>https://sample.example/blog/welcome</loc>
+    <lastmod>2026-10-05</lastmod>
+  </url>
+  <url>
+    <loc>https://sample.example/admin/dashboard</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://sample.example/blog/old-post</loc>
+    <lastmod>2024-01-15</lastmod>
+  </url>
+  <url>
+    <loc>https://sample.example/contact</loc>
+  </url>
+</urlset>
